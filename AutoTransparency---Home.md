@@ -16,7 +16,17 @@ The [vtkbioeng](http://www.bioengineering-research.com/software/vtkbioeng) colli
 ## Getting Started
 1. Install the latest nightly version of 3D Slicer for your platform from the official 3D Slicer [downloads](http://download.slicer.org/) page.
 2. Open the Extension Manager (shown in the red rectangle below).
-3. Download SlicerIGT and SlicerRT, found in the extension manager.  SlicerIGT has support for model creation while SlicerRT has support for collision detection.
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/ExtensionInstaller.png)
+3. Download SlicerIGT and SlicerRT, found in the extension manager.  SlicerIGT has support for model creation while SlicerRT has support for collision detection. 
+
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/InstallIGT.png)
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/InstallRT.png)
+
 4. Check out the AutoTransparency repository on GitHub to a location on your computer.
 5. Open the 3D Slicer 'Settings', select 'Modules' in the side bar, click on the '>>' button, and then the 'Add' button. A file browser window will open, allowing you to specify the location of where you checked out the AutoTransparency module. 
-6. The AutoTransparency module can be found under the 'Modules' dropdown and under the 'IGT' category.  
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/AccessAddButton.png)
+
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/AddAdditionalModulePath.png)
+
+6. The AutoTransparency module can be found under the 'Modules' dropdown and under the 'IGT' category. 
+![](https://github.com/vinyasHarish95/SlicerIGT/blob/master/AutoTransparency/Screenshots/AccessAutoTransparencyModule.png) 
